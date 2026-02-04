@@ -1,0 +1,12 @@
+verb,noun,freq_pair,freq_verb,freq_noun,PMI,verb_productivity,template_flag,label
+走,时间,6,5662,33289,-0.0336,5917,0,Needs Review
+看,声音,1,6238,4886,-0.0034,6267,0,Needs Review
+写,水,2,10317,11278,-0.6498,9099,0,Needs Review
+想,物质,2,8347,9421,-0.258,7585,0,Needs Review
+做,飞,1,19991,1529,-0.0062,14674,1,Needs Review
+实施,理论,6,9379,20008,-0.0292,6501,1,Needs Review
+开,错误,1,6873,5417,-0.2035,7962,0,Needs Review
+收,时间,2,1849,33289,-0.0131,2530,0,Needs Review
+打,现象,2,8595,9031,-0.245,7059,0,Needs Review
+降低,关系,1,5681,25984,-1.5809,4642,0,Needs Review
+学习,元素,2,12775,10921,-0.8314,8741,0,Needs Review

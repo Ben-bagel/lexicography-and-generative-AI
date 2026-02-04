@@ -1,0 +1,19 @@
+paths:
+  wiki_raw: "data/raw/wiki_zh_raw.txt"
+  db_path: "data/db/corpus_stats.sqlite"
+
+corpus:
+  max_lines: -1
+  sentence_max_len: 200
+  window_size: 4
+  min_token_len: 1
+
+pos:
+  verb_prefixes: ["v"]
+  noun_prefixes: ["n"]
+
+db:
+  batch_commit: 5000
+
+filters:
+  template_verbs: ["进行","做","加以","予以","采取","开展","实施","推动","加强","提高","提升","展开"]
